@@ -4,13 +4,12 @@ Welcome to my anthology on Continual Learning (CL). This repository contains my 
 
 
 ## Scope
-We cover:
 - Class Incremental Learning method for ViT architectures.
 - Application of Continual Learning in Segmentation Models
 
 
 ## Project Structure
-Each project/repository under this organization should include:
+Each project/repository under this organization includes:
 - A clear README describing the experiment.
 - Reproducible scripts for training and evaluation.
 
