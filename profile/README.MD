@@ -1,6 +1,6 @@
 # Continual & Incremental Learning — Organization Overview
 
-Welcome to my Anthology of Experiments on Continual Learning (CL). The objective is to analyse existing architectures in **Class-Incremental Learning (CIL)** — the hardest CL setting, where no task identity is given at inference and the model must classify across the union of all classes seen so far, without an exemplar/replay buffer.
+Welcome to my Anthology of Experiments on Continual Learning (CL). The objective is to analyse existing architectures in **Class-Incremental Learning (CIL)**, which is one of the most challenging CL setting, where no task identity is given at inference and the model must classify across the union of all classes seen so far, without an exemplar/replay buffer or any kind of knowledge-distillation support.
 
 Every experiment in this organization shares the same skeleton, so that results are comparable across repositories rather than being three unrelated one-offs:
 
